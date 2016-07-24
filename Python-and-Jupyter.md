@@ -14,4 +14,4 @@ If you need to use an earlier version of Python for some specific project you ca
 
 Anaconda also installs Jupyter, the new version of iPython notebooks newly designed to support other Data Science friendly languages such as R and Julia. (**Ju**lia, **Pyt**hon, and **R**)
 
-Jupyter notebooks are self-contained projects with data, code, graphs, and formatted text that make it easier to present your work.
+Jupyter notebooks are self-contained projects with data, code, graphs, and formatted text that make it easier to show your work to others.

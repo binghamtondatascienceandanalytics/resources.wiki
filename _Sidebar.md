@@ -1,8 +1,10 @@
 [[Resources Wiki Home|Home]]
-### Tools
+### The Big Three
 * [[R and RStudio|R-and-RStudio]]
 * [[Python and Jupyter|Python-and-Jupyter]]
 * [[SQL|SQL]]
+
+### Other Tools
 * Excel and PowerPivot
 * GitHub
 

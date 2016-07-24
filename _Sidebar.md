@@ -2,7 +2,7 @@
 ### Tools
 * [[R and RStudio|R-and-RStudio]]
 * [[Python and Jupyter|Python-and-Jupyter]]
-* SQL
+* [[SQL|SQL]]
 * Excel and PowerPivot
 * GitHub
 

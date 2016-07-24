@@ -1,4 +1,4 @@
-[[Wiki Home|Home]]
+[[Wiki Home Page|Home]]
 ### Tools
 * [[R and RStudio|R-and-RStudio]]
 * [[Python and Jupyter|Python-and-Jupyter]]

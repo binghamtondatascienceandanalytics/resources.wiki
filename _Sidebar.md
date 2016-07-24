@@ -1,4 +1,4 @@
-* R and RStudio
+* [[R and RStudio|]]
 * Python
 * SQL
 * Excel and PowerPivot

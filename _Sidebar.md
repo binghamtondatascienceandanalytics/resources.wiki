@@ -6,7 +6,7 @@
 * Excel and PowerPivot
 * GitHub
 
-### Terminology
+### Learn More
 * Data Science
 * Data Visualization
 * Data Analysis

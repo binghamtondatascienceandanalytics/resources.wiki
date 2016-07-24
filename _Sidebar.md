@@ -1,7 +1,7 @@
 [[Wiki Home|]]
 ### Tools
 * [[R and RStudio|R-and-RStudio]]
-* Python
+* [[Python|Python]]
 * SQL
 * Excel and PowerPivot
 * GitHub
